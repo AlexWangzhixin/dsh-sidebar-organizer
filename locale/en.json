@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar organizer · Current work on top",
+    "description": "Rebuilds the DSH Web GUI left sidebar browsing region: a persistent Current Work card at the top with one-click pinning, domain-grouped workspaces, live session states and native menus. Only the sidebar.workspaces slot is replaced; session logs and backend data are untouched."
+  }
+}

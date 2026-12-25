@@ -1,0 +1,45 @@
+{
+  "name": "dsh-sidebar-organizer",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A rebuilt sidebar for the DeepSeek Harness desktop Web GUI: pinned current work, live status, recent sessions, custom pinned rows with aliases and ordering.",
+  "license": "MIT",
+  "type": "module",
+  "icon": "icon.svg",
+  "engines": { "dsh": "^0.3.0-rc.5" },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "ROADMAP.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/smoke.cjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  }
+}
