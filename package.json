@@ -22,7 +22,9 @@
     "icon.svg",
     "README.md",
     "ROADMAP.md",
-    "LICENSE"
+    "CHANGELOG.md",
+    "LICENSE",
+    "tests"
   ],
   "scripts": {
     "test": "node tests/smoke.cjs"
@@ -43,3 +45,4 @@
     }
   }
 }
+
